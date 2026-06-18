@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local model
+saved_summary_model/
+
+# Dataset
+samsum-train.csv
+samsum-test.csv
+samsum-validation.csv
+
+# Virtual environment
+venv/
+.env

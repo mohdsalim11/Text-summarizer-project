@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+transformers
+torch
+huggingface_hub
+jinja2
+python-multipart
+sentencepiece
+safetensors
